@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer components {
+  /* Container */
+  .app-container {
+    @apply bg-[#0b0f15] text-slate-50 min-h-screen;
+  }
+
+  /* Forms */
+  .task-form {
+    @apply bg-[#181b22] border border-[#25272f] p-8 shadow-md rounded-lg;
+  }
+
+  .task-form-title {
+    @apply text-2xl font-bold text-[#d5e2ec];
+  }
+
+  .form-group {
+    @apply mb-4;
+  }
+
+  .form-input,
+  .form-textarea,
+  .form-select {
+    @apply w-full px-4 py-2 bg-[#10121b] border border-[#2e323d] rounded-md text-[#b8c7ca] placeholder-[#666875] focus:outline-none focus:ring-2 focus:ring-[#444e68] focus:border-transparent;
+  }
+
+  .form-button {
+    @apply w-full bg-[#adc6ff] hover:bg-[#89a9f3] text-[#012e6b] font-semibold py-2 rounded-md transition-colors duration-200 cursor-pointer;
+  }
+
+  .form-alert {
+    @apply text-red-500 text-sm mt-1;
+  }
+
+  /* Task Cards */
+  .task-card {
+    @apply bg-[#10121b] border border-[#2e323d] p-4 shadow-md rounded-md mb-2 hover:shadow-lg transition-shadow duration-200;
+  }
+
+  .task-card-header {
+    @apply flex justify-between items-center mb-2;
+  }
+
+  .task-card-title {
+    @apply font-bold text-lg text-slate-50;
+  }
+
+  .task-status {
+    @apply focus:outline-none focus:ring-0 rounded-md p-1 cursor-pointer;
+  }
+
+  .task-status-pending {
+    @apply bg-slate-800 text-slate-400 border border-slate-700;
+  }
+
+  .task-status-in-progress {
+    @apply bg-slate-800 text-amber-400 border border-amber-500;
+  }
+
+  .task-status-completed {
+    @apply bg-slate-800 text-emerald-400 border border-emerald-500;
+  }
+
+  .task-description {
+    @apply text-sm text-slate-400 mb-4;
+  }
+
+  .task-footer {
+    @apply flex items-center gap-3;
+  }
+
+  .task-avatar {
+    @apply rounded-full w-8 h-8 bg-slate-800 border border-[#adc6ff] flex justify-center items-center;
+  }
+
+  .task-avatar-text {
+    @apply uppercase font-semibold text-[#adc6ff];
+  }
+
+  .task-actions {
+    @apply ml-auto flex gap-2;
+  }
+
+  .task-action-button {
+    @apply p-2 hover:bg-slate-700 rounded transition-colors;
+  }
+
+  /* List */
+  .task-list-container {
+    @apply bg-[#181b22] overflow-y-auto min-h-0 max-h-[80vh] p-8 rounded-lg border border-[#25272f] shadow-md;
+  }
+
+  .task-list-container::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .task-list-container::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .task-list-container::-webkit-scrollbar-thumb {
+    background: rgb(173, 198, 255);
+    border-radius: 9999px;
+  }
+}
